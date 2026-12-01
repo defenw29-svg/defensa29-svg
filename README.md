@@ -16,7 +16,7 @@ Fundamentos de Docker y SecOps demostrados de forma continua en mis laboratorios
 
 🌐 **Cisco Systems:** Redes, ciberseguridad, análisis de amenazas, controles y seguridad perimetral.
 
-💻 **IBM SkillsBuild:** TI avanzada (DHCP/IP, cloud, APIs), ciberseguridad y datos.
+💻 **IBM SkillsBuild:** TI avanzada (DHCP/IP, cloud, APIs), ciberseguridad y datos. Metodologías ágiles (Agile Explorer)
 
 🤖 **Anthropic:** Claude 101 y Claude Code (Automatización, prompts y auditorías con RAG).
 
